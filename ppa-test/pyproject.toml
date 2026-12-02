@@ -1,0 +1,40 @@
+[project]
+name = "ppa-test"
+version = "0.1.0"
+description = "Privacy First AI Research and Document Agent Using PII Redaction, RAG and Web Search"
+readme = "README.md"
+authors = [
+    { name = "pyaephyoaungproject", email = "pyaephyoaungproject@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "chromadb>=1.5.9",
+    "duckduckgo-search>=8.1.1",
+    "langchain>=1.5.2",
+    "langchain-community>=0.4.2",
+    "langchain-google-genai>=4.5.4",
+    "presidio-analyzer>=2.2.366",
+    "presidio-anonymizer>=2.2.366",
+    "pypdf>=7.2.0",
+    "python-dotenv>=1.2.4",
+    "streamlit>=1.68.0",
+]
+
+[project.scripts]
+ppa-test = "ppa_test:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ruff>=0.17.6",
+]
+
+[tool.ruff]
+line_length = 88
+
+[tool.ruff.lint]
+Select = ["E", "F", "I"]
+
