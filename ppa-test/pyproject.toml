@@ -36,5 +36,5 @@ dev = [
 line_length = 88
 
 [tool.ruff.lint]
-Select = ["E", "F", "I"]
+select = ["E", "F", "I"]
 
